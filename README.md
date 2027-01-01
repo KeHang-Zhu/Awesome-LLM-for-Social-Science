@@ -45,6 +45,7 @@ To catch up with the latest research progress, this repository will be actively 
 **Human behavior**
 
 - Sreedhar, K., & Chilton, L. (2024). Simulating Human Strategic Behavior: Comparing Single and Multi-agent LLMs. arXiv preprint arXiv:2402.08189 [[Link to PDF]](https://arxiv.org/pdf/2402.08189.pdf)
+- Wang, Y., Lucas, G. M., Becerik-Gerber, B., & Ustun, V. (2025). Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. [[Link to PDF]](https://arxiv.org/pdf/2509.16457)
 
 **Survey analysis**
 
